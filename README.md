@@ -54,3 +54,4 @@ vidio-narasi-skill/
 ## Lisensi & Atribusi
 
 Dirilis di bawah lisensi **MIT** (lihat `LICENSE`). Resep `references/design-taste-frontend.md` disarikan dari proyek open-source [`Leonxlnx/taste-skill`](https://github.com/Leonxlnx/taste-skill) (Taste Skill 2.6, lisensi MIT).
+ok
